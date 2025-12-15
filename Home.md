@@ -1,20 +1,12 @@
-# CryptoScanner: Non-PQC Detection Tool (GUI)
+# CryptoScanner Wiki
 
-CryptoScanner는 실행파일/소스코드/키·인증서 등을 대상으로 **PQC 전환이 필요한 암호 알고리즘 사용 흔적을 탐지·분석**하는 도구입니다.
+CryptoScanner는 **MacOS / Linux / Windows**에서 동작하는 CryptoScanner의 GUI 애플리케이션입니다.  
+실행파일·소스코드·키/인증서 등을 대상으로 **PQC(양자내성암호) 전환이 필요한(= Non‑PQC) 암호 알고리즘 사용 흔적을 탐지하고 분석**하는 것을 목표로 합니다.
 
-## What you can do
-- Quick Scan: 파일/폴더 단위 스캔(짧게 확인)
-- Full Scan: 시스템 전체 스캔(시간 오래 걸림)
-- Result/Analyze: 날짜별 기록 조회, CSV 다운로드, 통계 차트(Overview/Algorithm Type)
+이 프로젝트는 크게 두 가지 분석 방식을 결합합니다.
 
-## Quick navigation
-- 처음 실행: [Getting Started](Getting-Started)
-- 설치: [Installation](Installation)
-- API 키 설정: [Configuration](Configuration)
-- 구조/설계: [Architecture](Architecture)
+- **정적 분석(Static Analysis)**: 코드/바이너리에서 암호 관련 흔적(알고리즘, 라이브러리 사용 등)을 찾아 “어디에 무엇이 쓰였는지”를 인벤토리 형태로 정리합니다.
+- **동적 분석(Dynamic Analysis)**: 프로그램 실행 중에 발생하는 암호 연산/라이브러리 호출 정보를 수집해, 정적 분석만으로 놓치기 쉬운 런타임 사용을 보완합니다.
 
-## Repo components (high-level)
-- CryptoScanner: C++ 정적 분석 백엔드
-- DynamicAnalysis: C++ 동적 분석 백엔드
-- crypto-scanner-gui: React + Electron GUI
-- LLM-Report: LLM 리포트/오케스트레이션 포맷(준비중)
+레포지토리(코드/빌드/실행 안내 포함):
+- [BOB14th-project/CryptoScanner_GUI](https://github.com/BOB14th-project/CryptoScanner_GUI)
