@@ -20,8 +20,6 @@ Google_API_KEY=YOUR_KEY_HERE
 
 ## Installation & Build
 
-아래 OS 섹션은 접어서 볼 수 있게 해두었습니다(메뉴/목차가 너무 길어지는 걸 방지).
-
 <details>
 <summary><strong>Linux (Debian/Ubuntu)</strong></summary>
 
