@@ -1,4 +1,4 @@
-# User Guide
+
 
 이 문서는 CryptoScanner_GUI를 **사용자 입장**에서 빠르게 쓰기 위한 안내서입니다.  
 
