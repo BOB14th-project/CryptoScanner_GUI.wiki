@@ -1,4 +1,3 @@
-# Troubleshooting
 
 CryptoScanner_GUI를 **빌드 / 실행 / 스캔**할 때 자주 막히는 지점만 정리했습니다.  
 
