@@ -1,5 +1,3 @@
-# Troublesbleshooting
-
 이 문서는 **CryptoScanner_GUI 프로젝트를 빌드/실행/스캔**할 때 자주 막히는 지점만 모았습니다.  
 (위키/깃헙 UI 관련 내용은 제외)
 
