@@ -1,0 +1,1 @@
+Welcome to the CryptoScanner_GUI wiki!
